@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>How to Earn – Business Partner Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  /* ── Reset & Base ── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --teal:        #00897B;
+    --teal-light:  #26A69A;
+    --teal-dark:   #00695C;
+    --teal-pale:   #E0F2F1;
+    --green:       #00C853;
+    --green-dark:  #00A040;
+    --green-pale:  #E8F5E9;
+    --accent:      #69F0AE;
+    --text-dark:   #1A2B3C;
+    --text-mid:    #3D5166;
+    --text-soft:   #607D8B;
+    --bg:          #F7FAFA;
+    --white:       #FFFFFF;
+    --radius-sm:   8px;
+    --radius-md:   14px;
+    --radius-lg:   20px;
+    --shadow-sm:   0 2px 8px rgba(0,137,123,.10);
+    --shadow-md:   0 4px 20px rgba(0,137,123,.14);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--text-dark);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Layout ── */
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 16px 48px;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    padding: 28px 0 20px;
+    text-align: center;
+  }
+
+  .hero-eyebrow {
+    display: inline-block;
+    background: var(--teal-pale);
+    color: var(--teal-dark);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 100px;
+    margin-bottom: 14px;
+  }
+
+  .hero h1 {
+    font-size: clamp(22px, 6vw, 32px);
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+  }
+
+  .hero h1 span {
+    background: linear-gradient(135deg, var(--teal), var(--teal-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-sub {
+    font-size: 14px;
+    color: var(--text-mid);
+    max-width: 480px;
+    margin: 0 auto 22px;
+  }
+
+  /* ── Video ── */
+  .video-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    background: #000;
+  }
+
+  .video-wrap iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  /* ── Section titles ── */
+  .section {
+    margin-top: 36px;
+  }
+
+  .section-title {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 16px;
+  }
+
+  .section-heading {
+    font-size: clamp(18px, 4.5vw, 24px);
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 18px;
+    line-height: 1.3;
+  }
+
+  /* ── Step Cards ── */
+  .steps { display: flex; flex-direction: column; gap: 12px; }
+
+  .step-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--white);
+    border-radius: var(--radius-md);
+    padding: 18px 18px 18px 16px;
+    box-shadow: var(--shadow-sm);
+    border-left: 4px solid var(--teal);
+    transition: box-shadow .2s;
+  }
+
+  .step-card:hover { box-shadow: var(--shadow-md); }
+
+  .step-emoji {
+    font-size: 28px;
+    line-height: 1;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .step-content {}
+
+  .step-num {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--teal-light);
+    margin-bottom: 2px;
+  }
+
+  .step-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+  }
+
+  .step-desc {
+    font-size: 13px;
+    color: var(--text-mid);
+    line-height: 1.55;
+  }
+
+  /* ── Earnings Example ── */
+  .receipt {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    margin-top: 4px;
+  }
+
+  .receipt-header {
+    background: linear-gradient(135deg, var(--teal), var(--teal-light));
+    padding: 14px 20px;
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .03em;
+  }
+
+  .receipt-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 20px;
+    border-bottom: 1px dashed #E8EEEE;
+  }
+
+  .receipt-row:last-of-type { border-bottom: none; }
+
+  .receipt-label {
+    font-size: 14px;
+    color: var(--text-mid);
+    font-weight: 500;
+  }
+
+  .receipt-value {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-dark);
+  }
+
+  .receipt-value.you-pay { color: var(--text-soft); font-size: 16px; }
+
+  .receipt-footer {
+    background: var(--green-pale);
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid var(--green);
+  }
+
+  .receipt-footer-label {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--green-dark);
+  }
+
+  .receipt-profit {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--green-dark);
+    letter-spacing: -.01em;
+  }
+
+  .receipt-sub {
+    font-size: 12px;
+    color: var(--text-soft);
+    padding: 10px 20px 14px;
+    text-align: center;
+    border-top: 1px solid #EDF2F2;
+  }
+
+  /* ── Benefit Chips ── */
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .benefit-chip {
+    background: var(--white);
+    border-radius: var(--radius-md);
+    padding: 14px 14px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    transition: box-shadow .2s;
+  }
+
+  .benefit-chip:hover { box-shadow: var(--shadow-md); }
+
+  .benefit-icon {
+    font-size: 20px;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
+  .benefit-text {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-dark);
+    line-height: 1.4;
+  }
+
+  /* ── FAQ ── */
+  .faq { display: flex; flex-direction: column; gap: 8px; }
+
+  details {
+    background: var(--white);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+  }
+
+  details[open] { box-shadow: var(--shadow-md); }
+
+  summary {
+    list-style: none;
+    padding: 16px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-dark);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+    gap: 12px;
+  }
+
+  summary::-webkit-details-marker { display: none; }
+
+  summary::after {
+    content: '';
+    display: block;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%2300897B' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: transform .25s ease;
+  }
+
+  details[open] summary::after { transform: rotate(180deg); }
+
+  .faq-answer {
+    padding: 0 18px 16px;
+    font-size: 13.5px;
+    color: var(--text-mid);
+    line-height: 1.65;
+    border-top: 1px solid #EDF2F2;
+    margin-top: 0;
+    padding-top: 14px;
+  }
+
+  .faq-answer strong { color: var(--teal-dark); }
+
+  /* ── CTA Banner ── */
+  .cta-banner {
+    background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal) 60%, var(--teal-light) 100%);
+    border-radius: var(--radius-lg);
+    padding: 24px 22px;
+    text-align: center;
+    margin-top: 8px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-banner::before {
+    content: '';
+    position: absolute;
+    top: -30px; right: -30px;
+    width: 100px; height: 100px;
+    background: rgba(105,240,174,.15);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .cta-banner::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: -20px;
+    width: 130px; height: 130px;
+    background: rgba(255,255,255,.06);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .cta-emoji { font-size: 32px; margin-bottom: 8px; display: block; }
+
+  .cta-banner h3 {
+    font-size: clamp(16px, 4vw, 20px);
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+
+  .cta-banner p {
+    font-size: 13.5px;
+    color: rgba(255,255,255,.85);
+    max-width: 400px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+
+  .cta-hint {
+    margin-top: 16px;
+    background: rgba(255,255,255,.15);
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 100px;
+    display: inline-block;
+    padding: 8px 20px;
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 600;
+    backdrop-filter: blur(4px);
+  }
+
+  /* ── Divider ── */
+  .divider {
+    border: none;
+    border-top: 1px solid #E0EBEB;
+    margin: 32px 0 0;
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 380px) {
+    .benefits-grid { grid-template-columns: 1fr; }
+    .receipt-profit { font-size: 22px; }
+  }
+
+  @media (min-width: 600px) {
+    .page { padding: 0 24px 56px; }
+    .hero { padding: 36px 0 24px; }
+    .step-card { padding: 20px 22px; }
+    .benefit-chip { padding: 16px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<main class="page" role="main">
+
+  <!-- ── Hero ── -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-eyebrow">Business Partner Guide</div>
+    <h1>Turn your network<br>into <span>real income</span> 💚</h1>
+    <p class="hero-sub">Sell authentic North-East products under your own brand. You set the price, we ship — you keep every rupee of profit.</p>
+    <div class="video-wrap">
+      <iframe
+        src="https://www.youtube.com/embed/bqpF0r5Bs-E?playsinline=1&rel=0"
+        title="How to Earn as a Business Partner – Tutorial"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+        loading="lazy"
+      ></iframe>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── How It Works ── -->
+  <section class="section" aria-labelledby="steps-heading">
+    <div class="section-title">The Process</div>
+    <h2 class="section-heading" id="steps-heading">How it works in 4 simple steps</h2>
+    <ol class="steps" aria-label="Four steps to earn">
+
+      <li class="step-card">
+        <div class="step-emoji" aria-hidden="true">🛍️</div>
+        <div class="step-content">
+          <div class="step-num">Step 1</div>
+          <div class="step-title">Browse &amp; Choose Products</div>
+          <p class="step-desc">Pick any product from our catalogue — traditional crafts, handlooms, wellness items, and more from Northeast India.</p>
+        </div>
+      </li>
+
+      <li class="step-card">
+        <div class="step-emoji" aria-hidden="true">💰</div>
+        <div class="step-content">
+          <div class="step-num">Step 2</div>
+          <div class="step-title">Set Your Own Selling Price</div>
+          <p class="step-desc">Add a margin (₹ or %) on top of the base price. That's your profit — we never reveal your cost to your customer.</p>
+        </div>
+      </li>
+
+      <li class="step-card">
+        <div class="step-emoji" aria-hidden="true">🚚</div>
+        <div class="step-content">
+          <div class="step-num">Step 3</div>
+          <div class="step-title">We Ship to Your Customer</div>
+          <p class="step-desc">Share your customer's address and phone. We pack and deliver the order white-labelled under your business name — our store name stays invisible.</p>
+        </div>
+      </li>
+
+      <li class="step-card">
+        <div class="step-emoji" aria-hidden="true">🤝</div>
+        <div class="step-content">
+          <div class="step-num">Step 4</div>
+          <div class="step-title">You Keep 100% of Your Profit</div>
+          <p class="step-desc">Collect your selling price directly from your customer. Your margin is entirely yours — we deduct nothing from it.</p>
+        </div>
+      </li>
+
+    </ol>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── Earnings Example ── -->
+  <section class="section" aria-labelledby="example-heading">
+    <div class="section-title">Real Example</div>
+    <h2 class="section-heading" id="example-heading">See exactly how the money works</h2>
+
+    <div class="receipt" role="figure" aria-label="Earnings calculation example">
+      <div class="receipt-header">📦 Sample Order — Handwoven Eri Silk Stole</div>
+
+      <div class="receipt-row">
+        <span class="receipt-label">You pay us (base price)</span>
+        <span class="receipt-value you-pay">₹599</span>
+      </div>
+
+      <div class="receipt-row">
+        <span class="receipt-label">You sell at (your price)</span>
+        <span class="receipt-value">₹699</span>
+      </div>
+
+      <div class="receipt-footer">
+        <span class="receipt-footer-label">🎉 Your profit, per order</span>
+        <span class="receipt-profit">₹100</span>
+      </div>
+
+      <p class="receipt-sub">Sell 10 orders a week → <strong style="color:var(--green-dark)">₹1,000+ weekly</strong>, from your phone, at your pace.</p>
+    </div>
+
+    <p style="font-size:13px;color:var(--text-soft);margin-top:12px;text-align:center;">
+      You decide the margin. Sell at ₹749, ₹799 — it's entirely your call.
+    </p>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── Benefits ── -->
+  <section class="section" aria-labelledby="benefits-heading">
+    <div class="section-title">Why Partners Love It</div>
+    <h2 class="section-heading" id="benefits-heading">What you get as a Business Partner</h2>
+
+    <div class="benefits-grid">
+      <div class="benefit-chip">
+        <div class="benefit-icon" aria-hidden="true">💯</div>
+        <div class="benefit-text">Keep 100% of your margin — no platform cuts</div>
+      </div>
+      <div class="benefit-chip">
+        <div class="benefit-icon" aria-hidden="true">🏷️</div>
+        <div class="benefit-text">Sell under your own brand (white-label delivery)</div>
+      </div>
+      <div class="benefit-chip">
+        <div class="benefit-icon" aria-hidden="true">📦</div>
+        <div class="benefit-text">We handle all packing, shipping &amp; delivery</div>
+      </div>
+      <div class="benefit-chip">
+        <div class="benefit-icon" aria-hidden="true">🔒</div>
+        <div class="benefit-text">Safe prepaid orders — no cash-on-delivery risk</div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── FAQ ── -->
+  <section class="section" aria-labelledby="faq-heading">
+    <div class="section-title">FAQ</div>
+    <h2 class="section-heading" id="faq-heading">Common questions</h2>
+
+    <div class="faq" role="list">
+
+      <details role="listitem">
+        <summary>How do I get paid by my customer?</summary>
+        <div class="faq-answer">
+          You collect payment <strong>directly from your own customer</strong> — via UPI, bank transfer, or any method you prefer. You simply keep what you earn. We don't touch your customer's payment at all.
+        </div>
+      </details>
+
+      <details role="listitem">
+        <summary>Who actually ships the order?</summary>
+        <div class="faq-answer">
+          <strong>We do.</strong> Once you place an order and pay us the base price, our team packs and dispatches it to your customer's address using trusted courier partners. You track it through the app.
+        </div>
+      </details>
+
+      <details role="listitem">
+        <summary>Will my customer ever see my cost price?</summary>
+        <div class="faq-answer">
+          <strong>Never.</strong> The package is white-labelled — it goes out under your business name (or as a plain shipment). There is no invoice or pricetag inside showing what you paid us. Your margin stays completely private.
+        </div>
+      </details>
+
+      <details role="listitem">
+        <summary>Is there a joining fee or monthly charge?</summary>
+        <div class="faq-answer">
+          <strong>No joining fee.</strong> There is no subscription or platform charge. You simply pay the base price each time you place an order — and you earn your margin when your customer pays you.
+        </div>
+      </details>
+
+      <details role="listitem">
+        <summary>What payment methods can I use to pay for orders?</summary>
+        <div class="faq-answer">
+          We accept <strong>UPI, IMPS/NEFT bank transfer, and major online payment methods</strong>. All orders are prepaid — we do not offer cash on delivery for Business Partner orders.
+        </div>
+      </details>
+
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <!-- ── CTA ── -->
+  <section class="section" aria-labelledby="cta-heading">
+    <div class="cta-banner">
+      <span class="cta-emoji" aria-hidden="true">🚀</span>
+      <h3 id="cta-heading">Ready to start earning?</h3>
+      <p>Head back to the app, open any product you'd like to sell, and tap <strong style="color:var(--accent)">Share</strong> to send it to your first customer.</p>
+      <div class="cta-hint" aria-label="Instruction">App → Product → Tap Share ✨</div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
